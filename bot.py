@@ -35,8 +35,8 @@ logging.basicConfig(level=logging.INFO)
 log = logging.getLogger("host-bot")
 
 # ======================= CONFIG =======================
-BOT_TOKEN = os.environ["9220401456:AAEGWq58gVKcr0hJJlGHqIdUgf3EMhMJ6XA"]
-ADMIN_IDS = {int(x) for x in os.environ.get("6649307216", "").replace(" ", "").split(",") if x}
+BOT_TOKEN = os.environ["BOT_TOKEN"]
+ADMIN_IDS = {int(x) for x in os.environ.get("ADMIN_IDS", "").replace(" ", "").split(",") if x}
 STORE_NAME = os.environ.get("STORE_NAME", "My Hosting Store")
 SUPPORT_USERNAME = os.environ.get("SUPPORT_USERNAME", "").lstrip("@")
 CUR = os.environ.get("CURRENCY", "₹")
